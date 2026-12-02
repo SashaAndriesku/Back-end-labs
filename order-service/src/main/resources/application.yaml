@@ -1,0 +1,18 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: order-service
+
+catalog:
+  client:
+    transport: http
+    http:
+      base-url: http://localhost:8082
+      connect-timeout: 2s
+      read-timeout: 3s
+    grpc:
+      host: localhost
+      port: 9090
+      deadline: 2s
