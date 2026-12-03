@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: Lab_12
+  freemarker:
+    template-loader-path: classpath:/reports/
+    default-encoding: UTF-8
+    locale: uk_UA
+
+app:
+  reports:
+    zone-id: Europe/Kyiv
+    pdf-max-rows: 50
+    csv-page-size: 500
+    storage-dir: ./data/reports
+    regular-font-path: /reports/fonts/DejaVuSans.ttf
+    bold-font-path: /reports/fonts/DejaVuSans-Bold.ttf
