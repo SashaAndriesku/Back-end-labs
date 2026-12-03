@@ -1,0 +1,7 @@
+sku,name,categoryCode,supplierCode,price,stock
+SKU-101,Mechanical Keyboard K1,ELEC,SUP-A,2499.00,15
+SKU-102,Wireless Mouse M2,ELEC,SUP-A,1199.50,30
+SKU-BAD-1,Broken Negative Price,ELEC,SUP-A,-50.00,5
+SKU-103,USB-C Hub 7-in-1,ELEC,SUP-A,899.00,20
+SKU-BAD-2,Unknown Category Item,NON_EXISTENT,SUP-A,500.00,10
+SKU-104,27-inch IPS Monitor,ELEC,SUP-A,8999.00,8
